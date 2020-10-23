@@ -17,5 +17,5 @@
 
 1. Recognise that you're cooler than the VSCode people
 2. ESlint/Prettier support is installed by default. These should prompt you to ask if you want to auto-format. If they don't, go to "Settings" and...
-  * Prettier - search for "prettier", set "run for files" to `{**/*,*}.{js,ts,jsx,tsx}` and click "on code reformat" and "on save"
-  * ESLint - search for "eslint" and set "automatic ESLint configuration"
+    * Prettier - search for "prettier", set "run for files" to `{**/*,*}.{js,ts,jsx,tsx}` and click "on code reformat" and "on save"
+    * ESLint - search for "eslint" and set "automatic ESLint configuration"
