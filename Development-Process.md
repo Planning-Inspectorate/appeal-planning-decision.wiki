@@ -108,7 +108,7 @@ s cebc283 change 1
 s d6af50c change 2
 ```
 
-Save and close the changes (if you're using Vim enter **:wq!*** to save and quit).  You've just squashes change1 and change2 into your intitial commit.  You can now force push your squashed commit to github using...
+Save and close the changes (if you're using Vim enter **:wq!** to save and quit).  You've just squashes change1 and change2 into your intitial commit.  You can now force push your squashed commit to github using...
 
 ```git push f4 feature/ucd-700-make-a-widget --force```
 
