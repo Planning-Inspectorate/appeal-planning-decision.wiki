@@ -33,7 +33,41 @@ You should now have everything ready on staging to push to the branch to the rem
 
 ```git push f4 feature/ucd-700-make-a-widget```
 
-Open up github and browse to ```https://github.com/foundry4/appeal-planning-decision``` and you should see your branch ready to set up a code review.
+Open up github and browse to ```https://github.com/foundry4/appeal-planning-decision``` and you should see your branch ready to set up a code review.  Once you're code review is setup other developers should then review your changes and make comments.  If there are changes required, make your changes. We'll go through the process of making a change, committing locally, making another change and then squashing those changes using rebase to make a nice clean single commit to github.  So, make a change and then..
+
+```git commit -am "change 1"```
+
+Make another change and then...
+
+```git commit -am "change 2"```
+
+If you now do a ```git log``` your history should look something like:
+
+```
+commit d6af50c2af6022c25b87045d2f861ed32e6e95b6 (HEAD -> feature/ucd-700-make-a-widget)
+Author: Jon Morgan <morgz.dev74@gmail.com>
+Date:   Wed Oct 28 11:16:27 2020 +0000
+
+    change 2
+
+commit cebc283c1a2a9aa5b1a91753d7dfc245567ccc22
+Author: Jon Morgan <morgz.dev74@gmail.com>
+Date:   Wed Oct 28 11:10:25 2020 +0000
+
+    change 1
+
+commit c829bbbd9ccec3f36285ef126f4a8b8e8dcf35af
+Author: Jon Morgan <morgz.dev74@gmail.com>
+Date:   Wed Oct 28 11:10:09 2020 +0000
+
+    feature(make-a-widget) - I've done my codes and made a widget!
+```
+
+What we now want to do is squash change1 and change2 into our initial commit.  Now, there's probably a nicer way to do this but this is how I do it.  You get the commit hash of the commit you want to squash into, in this case **c829bbbd9ccec3f36285ef126f4a8b8e8dcf35af** and, using that, use interactive rebase as follows:
+
+```git rebase -i c829bbbd9ccec3f36285ef126f4a8b8e8dcf35af~1```
+
+
 
 
 
