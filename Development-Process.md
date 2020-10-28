@@ -1,4 +1,4 @@
-### Development Workflow
+### Version Control Workflow
 Ok, so we're doing trunk-based development on this project.  A nice little overview can be found [here](https://trunkbaseddevelopment.com/) and here's a step-by-step guide on how we use git on the command line for this.
 
 So, let's work on a feature from a made up ticket in Jira called **UCD-700 - Make a Widget** .  First, open up your terminal and clone our repository from github.
