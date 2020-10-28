@@ -63,9 +63,56 @@ Date:   Wed Oct 28 11:10:09 2020 +0000
     feature(make-a-widget) - I've done my codes and made a widget!
 ```
 
-What we now want to do is squash change1 and change2 into our initial commit.  Now, there's probably a nicer way to do this but this is how I do it.  You get the commit hash of the commit you want to squash into, in this case **c829bbbd9ccec3f36285ef126f4a8b8e8dcf35af** and, using that, use interactive rebase as follows:
+What we now want to do is squash change1 and change2 into our initial commit.  Now, there's probably a nicer way to do this but this is how I do it.  You get the commit hash of the commit you want to squash into, in this case **c829bbbd9ccec3f36285ef126f4a8b8e8dcf35af** and, using that hash, use interactive rebase as follows:
 
 ```git rebase -i c829bbbd9ccec3f36285ef126f4a8b8e8dcf35af~1```
+
+Vim should load up and you'll will be shown the following:
+
+```
+pick c829bbb feature(make-a-widget) - I've done my codes and made a widget!
+pick cebc283 change 1
+pick d6af50c change 2
+
+# Rebase 658d418..d6af50c onto 658d418 (3 commands)
+#
+# Commands:
+# p, pick <commit> = use commit
+# r, reword <commit> = use commit, but edit the commit message
+# e, edit <commit> = use commit, but stop for amending
+# s, squash <commit> = use commit, but meld into previous commit
+# f, fixup <commit> = like "squash", but discard this commit's log message
+# x, exec <command> = run command (the rest of the line) using shell
+# b, break = stop here (continue rebase later with 'git rebase --continue')
+# d, drop <commit> = remove commit
+# l, label <label> = label current HEAD with a name
+# t, reset <label> = reset HEAD to a label
+# m, merge [-C <commit> | -c <commit>] <label> [# <oneline>]
+# .       create a merge commit using the original merge commit's
+# .       message (or the oneline, if no original merge commit was
+# .       specified). Use -c <commit> to reword the commit message.
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+#
+```
+
+You'll see the command list there with the options you can use on each commit.  We want to use squash (s) on the lines for 'change 1' and 'change 2' so go ahead and replace **pick** with **s**, your rebase should then look as follows:
+
+```
+pick c829bbb feature(make-a-widget) - I've done my codes and made a widget!
+s cebc283 change 1
+s d6af50c change 2
+```
+
+Save and close the changes (if you're using Vim enter **:wq!*** to save and quit).  You've just squashes change1 and change2 into your intitial commit.  You can now force push your squashed commit to github using...
+
+```git push f4 feature/ucd-700-make-a-widget --force```
+
+
 
 
 
