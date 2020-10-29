@@ -116,9 +116,9 @@ Save and close the changes (if you're using Vim, enter **:wq!** to save and quit
 ```git push f4 feature/ucd-700-make-a-widget --force```
 
 ### Keeping Your Local Feature/Fix Branch Up-To-Date With The Master Branch Via 'Stash'
-I tend to regularly pull down the master branch to get all the other developers changes and rebase my feature or fix branch with master. This way you get less merge conflicts as there's less code to merge in. Do do this:
+I tend to regularly pull down the master branch to get all the other developers changes and rebase my feature or fix branch with master. This way you get less merge conflicts as there's less code to merge in. To do this:
 
-Either commit the changes you've made on your branch or do a **stash**.  A stash puts all your changes files into a temporary store and you're able to switch to other branches then apply that stash. Do this with:
+Either commit the changes you've made on your branch or do a **stash**.  A stash puts all your changed files into a temporary store and you're able to switch to other branches then apply that stash. Do this with:
 
 ```git stash```
 
