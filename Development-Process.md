@@ -134,7 +134,7 @@ Now, switch back to your feature/fix branch and do a:
 
 ```git rebase master```
 
-If you have any merge conflicts they'll need to be fixed but you branch commits will have no replayed over the latest commits from master.
+If you have any merge conflicts they'll need to be fixed but your branch commits will have now replayed above the latest commits from master.
 
 You can now apply your changes that you temporarily stashed with:
 
