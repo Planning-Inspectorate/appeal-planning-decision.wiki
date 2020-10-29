@@ -33,7 +33,10 @@ You should now have everything ready on staging to push to the branch to the rem
 
 ```git push f4 feature/ucd-700-make-a-widget```
 
-Open up github and browse to ```https://github.com/foundry4/appeal-planning-decision``` and you should see your branch ready to set up a code review.  Once you're code review is setup other developers should then review your changes and make comments.  If there are changes required, make your changes. We'll go through the process of making a change, committing locally, making another change and then squashing those changes using rebase to make a nice clean single commit to github.  So, make a change and then..
+Open up github and browse to ```https://github.com/foundry4/appeal-planning-decision``` and you should see your branch ready to set up a code review.  Once you're code review is setup other developers should then review your changes and make comments.
+
+### Squashing Commits
+If there are changes required, make your changes. We'll go through the process of making a change, committing locally, making another change and then squashing those changes using rebase to make a nice clean single commit to github.  So, make a change and then..
 
 ```git commit -am "change 1"```
 
@@ -111,6 +114,28 @@ s d6af50c change 2
 Save and close the changes (if you're using Vim, enter **:wq!** to save and quit).  You've just squashed **change1** and **change2** into your initial commit.  You can now force push your squashed commit to github using...
 
 ```git push f4 feature/ucd-700-make-a-widget --force```
+
+### Keeping Your Local Feature/Fix Branch Up-To-Date With The Master Branch
+I tend to regularly pull down the master branch to get all the other developers changes and rebase my feature or fix branch with master. This way you get less merge conflicts as there's less code to merge in. Do do this:
+
+Either commit the changes you've made on your branch or do a **stash**.  A stash puts all your changes files into a temporary store and you're able to switch to other branches then apply that stash. Do this with:
+
+```git stash```
+
+Switch to the master branch with:
+
+```git checkout master```
+
+Then pull the latest changes from remote into your local master branch with a rebase:
+
+```git pull f4 master --rebase```
+
+Now, switch back to your feature/fix branch and do a:
+
+```git rebase master```
+
+If you have an merge conflicts they'll need to be fixed but you branch commits will have no replayed over the latest commits from master.
+
 
 
 
