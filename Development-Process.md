@@ -1,3 +1,6 @@
+### Best Practice Guide
+We adhere to modern best practices at Foundry4.  For this project we use [these node.js best practices](https://github.com/goldbergyoni/nodebestpractices). Please ensure you follow this guide as closely as possible.
+ 
 ### Version Control Workflow
 Ok, so we're doing trunk-based development on this project.  A nice little overview can be found [here](https://trunkbaseddevelopment.com/) and here's a step-by-step guide on how we use git on the command line for this.
 
