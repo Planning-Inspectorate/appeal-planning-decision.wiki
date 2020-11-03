@@ -27,7 +27,7 @@ When you're done and want to add new files and commit any changed files, do this
 
 This will add any new files to staging.  We can now commit changes and add a comment to the commit...
 
-```git commit -am "feat(make-a-widget): ive done my codes and made a widget!"```
+```git commit -am "feat(make-a-widget): ive done my codes and made a widget"```
 
 You should now have everything ready on staging to push to the branch to the remote repository on github.  You can push with...
 
