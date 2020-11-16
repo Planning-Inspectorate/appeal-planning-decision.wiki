@@ -43,6 +43,8 @@ Run `git rebase -i HEAD~3` to get the 3 latest commits - the `3` can be changed 
 
 This will present an interactive screen that looks like this:
 
+> NB. The latest commit it at the bottom
+
 ```
 pick 7fa9388 (feature/my-wonderful-feature): feat(some-brilliant-feat): this is a brilliant feature I've worked hard on
 pick bf2a09e erm, not sure why CI has broken so another go
