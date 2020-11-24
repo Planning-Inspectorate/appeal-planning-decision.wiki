@@ -1,3 +1,5 @@
+> Have a read of [GitLab's recent article](https://about.gitlab.com/blog/2020/11/23/keep-git-history-clean-with-interactive-rebase/) for more info on what you can do with Rebase
+
 During development on a feature branch, there will be times when we need to update our branch because the `master` branch has received an update. In order to keep a linear Git history, please avoid using the `git merge master` command.
 
 # Introducing Git Rebase
