@@ -5,7 +5,6 @@
 ```bash
 # Anything with xxx is a secret that you will need to acquire yourself
 
-# PINS
 export ARM_CLIENT_ID=xxx
 export ARM_CLIENT_SECRET=xxx
 export ARM_SUBSCRIPTION_ID=xxx
